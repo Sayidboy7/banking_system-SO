@@ -12,7 +12,7 @@ next you need to install all related packages for this project from requirements
 Finally you can execute the app.py and use the system for you only!
 --
 
--- varsion : 1.0.2
+-- varsion : 1.3
 
 # Author Sayidboy7
 For contact : //t.me/@sayidboy7
